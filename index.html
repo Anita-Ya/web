@@ -9279,6 +9279,23 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 	</script>
 	<script>
 	  document.addEventListener('DOMContentLoaded', function () {
+	    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+	    const nodes = [];
+	    while (walker.nextNode()) nodes.push(walker.currentNode);
+	    nodes.forEach(function (node) {
+	      node.nodeValue = node.nodeValue
+	        .replaceAll('Price- 2499', 'Price- 3124')
+	        .replaceAll('Price- 2499', 'Price- 3124')
+	        .replaceAll('Offer Price- 3870', 'Offer Price- 2499')
+	        .replaceAll('COD - 4300', 'COD - 2499')
+	        .replaceAll('Price- 8600', 'Price- 6248')
+	        .replaceAll('Offer Price- 7740', 'Offer Price- 4998')
+	        .replaceAll('COD - 8600', 'COD - 4998');
+	    });
+	  });
+	</script>
+	<script>
+	  document.addEventListener('DOMContentLoaded', function () {
 	    document.querySelectorAll('img[src*="improved-Sperm-Quality-2"]').forEach(function (image) {
 	      image.src = 'assets/improved-Sperm-Quality-2.avif';
 	      image.removeAttribute('srcset');
