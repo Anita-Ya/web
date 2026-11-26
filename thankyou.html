@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You | Vayuveda Organics</title>
+  <style>
+    :root { --green: #2f6658; --offer: #008b13; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 32px; font-family: Arial, sans-serif; color: #111; background: #fff; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 1700px; margin: auto; }
+    .card { border: 12px solid var(--green); border-radius: 42px 42px 0 0; padding: 18px 24px 32px; text-align: center; }
+    h1 { margin: 0 0 4px; font-size: clamp(28px, 3vw, 48px); color: #172333; }
+    .discount { margin: 0 0 18px; font-size: clamp(20px, 2vw, 32px); font-weight: 700; }
+    .discount span { color: green; }
+    ul { text-align: left; margin: 0; padding-left: 28px; font-size: clamp(18px, 1.7vw, 28px); font-weight: 700; line-height: 1.5; }
+    .product { width: 100%; max-width: 650px; height: 360px; object-fit: contain; margin: 38px auto 18px; display: block; }
+    .price { font-size: clamp(22px, 2vw, 30px); line-height: 1.25; }
+    .old { color: red; text-decoration: line-through; }
+    .offer { color: var(--offer); font-weight: 700; }
+    .payment { margin-top: 18px; color: #567080; font-size: clamp(16px, 1.4vw, 24px); }
+    @media (max-width: 800px) { body { padding: 12px; } .grid { grid-template-columns: 1fr; } .card { border-width: 8px; border-radius: 28px 28px 0 0; } .product { height: 280px; } }
+  </style>
+</head>
+<body>
+  <main class="grid">
+    <section class="card">
+      <h1>Buy Male 4 Months Course</h1>
+      <p class="discount">ऑनलाइन पेमेंट करने पर पायें <span>10% का डिस्काउंट</span></p>
+      <ul><li>4 महीनों की दवा: ₹2499/-</li><li>प्राथमिकता पर एक्सपर्ट्स का कंसल्टेशन</li><li>डिलीवरी – FREE</li></ul>
+      <img class="product" src="assets/product%20malepng.avif" alt="Kulvansh Male product">
+      <div class="price">Price- <span class="old">₹3124/-</span><br><span class="offer">Offer Price- ₹2499/- only</span></div>
+      <p class="payment">Pay securely using Credit Card, EMI, Debit Card, Net Banking, UPI, Wallets</p>
+    </section>
+    <section class="card">
+      <h1>Buy Female 4 Months Course</h1>
+      <p class="discount">ऑनलाइन पेमेंट करने पर पायें <span>10% का डिस्काउंट</span></p>
+      <ul><li>4 महीनों की दवा: ₹2499/-</li><li>प्राथमिकता पर एक्सपर्ट्स का कंसल्टेशन</li><li>डिलीवरी – FREE</li></ul>
+      <img class="product" src="assets/product.avif" alt="Kulvansh Female product">
+      <div class="price">Price- <span class="old">₹3124/-</span><br><span class="offer">Offer Price- ₹2499/- only</span></div>
+      <p class="payment">Pay securely using Credit Card, EMI, Debit Card, Net Banking, UPI, Wallets</p>
+    </section>
+  </main>
+</body>
+</html>
