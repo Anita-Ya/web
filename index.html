@@ -9064,7 +9064,10 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 		document.addEventListener('DOMContentLoaded', function () {
 			document.querySelectorAll('body *').forEach(function (element) {
 				if (element.children.length === 0 && element.textContent.includes('4300')) {
-					element.textContent = element.textContent.replaceAll('4300', '2499').replaceAll('5300', '3124');
+				element.textContent = element.textContent
+					.replaceAll('4300', '2499')
+					.replaceAll('3870', '2499')
+					.replaceAll('5300', '3124');
 				}
 			});
 		});
@@ -9236,7 +9239,10 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 			const nodes = [];
 			while (walker.nextNode()) nodes.push(walker.currentNode);
 			nodes.forEach(function (node) {
-				node.nodeValue = node.nodeValue.replaceAll('4300', '2499').replaceAll('5300', '3124');
+				node.nodeValue = node.nodeValue
+					.replaceAll('4300', '2499')
+					.replaceAll('3870', '2499')
+					.replaceAll('5300', '3124');
 			});
 		});
 	</script>
@@ -9283,6 +9289,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 	        .replaceAll('Price- 2499', 'Price- 3124')
 	        .replaceAll('Price- 2499', 'Price- 3124')
 	        .replaceAll('Offer Price- 3870', 'Offer Price- 2499')
+	        .replaceAll('3870', '2499')
 	        .replaceAll('COD - 4300', 'COD - 2499')
 	        .replaceAll('Price- 8600', 'Price- 6248')
 	        .replaceAll('Offer Price- 7740', 'Offer Price- 4998')
